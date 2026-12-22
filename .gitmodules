@@ -40,4 +40,4 @@
 	url = https://github.com/TelegramMessenger/Loom.git
 [submodule "tools/agent-harness"]
 	path = tools/agent-harness
-	url = https://github.com/TelegramMessenger/Dictator.git
+	url = https://github.com/rven1e/Dictator-Native.git

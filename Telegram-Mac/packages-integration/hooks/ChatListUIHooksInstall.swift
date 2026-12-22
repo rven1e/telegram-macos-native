@@ -29,7 +29,7 @@ extension ChatController: @retroactive ChatListChatController {
 
 private let crashReportStore = CrashReportStore(handledKey: "crashReports.handledUntil." + ApiEnvironment.prefix)
 
-private let harnessBundleIdentifier = "org.telegram.agent-harness"
+private let harnessBundleIdentifier = "org.dictatornative.agent"
 private let harnessCrashReportStore = CrashReportStore(handledKey: "crashReports.teleharness.handledUntil." + ApiEnvironment.prefix, processName: "Dictator", formerNames: ["Teleharness"], bundleIdentifier: harnessBundleIdentifier)
 
 private var crashReportSource: String {

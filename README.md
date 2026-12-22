@@ -1,3 +1,9 @@
+# Dictator Native companion — experimental preview
+
+Unofficial macOS companion for [Dictator Native](https://github.com/rven1e/Dictator-Native/tree/native-macos-preview). See [native build instructions and limitations](NATIVE_BUILD.md). This is source for development, not a distributable application.
+
+## Upstream README (reference)
+
 <div align="center">
   <img src="Telegram-Mac/Assets.xcassets/AppIcon.appiconset/Logo_1024.png"
       width="125" 

@@ -28,11 +28,7 @@ let package = Package(
             dependencies: [.product(name: "SharedCore", package: "SharedCore"),
                            .product(name: "MetalEngine", package: "MetalEngine", condition: nil)],
             path: "Sources/",
-            exclude: ["RadialDust"],
-            resources: [.copy("DustEffectShaders.metal"),
-                        .copy("loki_header.metal"),
-                        .copy("loki.metal"),
-                        .copy("ThemeDissolveShaders.metal")]),
+            exclude: ["RadialDust"]),
         .testTarget(name: "DustLayerTests", dependencies: ["DustLayer"])
     ]
 )

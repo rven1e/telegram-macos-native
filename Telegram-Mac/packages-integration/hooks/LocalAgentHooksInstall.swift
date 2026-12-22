@@ -98,7 +98,7 @@ func installLocalAgentHooks() {
     #if STABLE || APP_STORE
     DictatorInstaller.updatesSource = "dictator_release"
     #endif
-    LocalAgentClient.serverRequirement = "identifier \"org.telegram.agent-harness\" and anchor apple generic and certificate leaf[subject.OU] = \"6N38VWS5BX\""
+    LocalAgentClient.serverRequirement = LocalAgentClient.labServerRequirement
     var hooks = LocalAgentHooks(
         folderPredicate: { filter in
             return chatListFilterPredicate(for: filter, communityCategories: [:])
@@ -1576,7 +1576,7 @@ func activateAIAssistant(context: AccountContext) {
         }
     }
     service.relaunchHarness = {
-        guard let url = NSWorkspace.shared.urlForApplication(withBundleIdentifier: "org.telegram.agent-harness") else {
+        guard let url = NSWorkspace.shared.urlForApplication(withBundleIdentifier: "org.dictatornative.agent") else {
             return
         }
         if #available(macOS 10.15, *) {

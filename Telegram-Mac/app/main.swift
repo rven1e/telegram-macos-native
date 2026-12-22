@@ -12,6 +12,11 @@ import SharedCore
 import LocalAnimations
 import TelegramMediaResources
 import MediaDecodeXPC
+import LocalAgent
+
+#if DEBUG
+// Public preview: private lab smoke entrypoints omitted.
+#endif
 #if !APP_STORE
 import SettingsUI
 
@@ -35,7 +40,7 @@ MediaDecodeClient.shared.prewarm()
 
 SharedCore.initializeOpenSSL()
 #if DEBUG
-if let profile = ApiEnvironment.isolatedTestProfile, let defaults = UserDefaults(suiteName: "ru.keepcoder.Telegram.isolated." + profile) {
+if let profile = ApiEnvironment.isolatedTestProfile, let defaults = UserDefaults(suiteName: "org.dictatornative.telegram.isolated." + profile) {
     let standard: @convention(block) (AnyObject) -> UserDefaults = { _ in defaults }
     if let method = class_getClassMethod(UserDefaults.self, #selector(getter: UserDefaults.standard)) {
         method_setImplementation(method, imp_implementationWithBlock(standard))
